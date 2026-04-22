@@ -1,0 +1,9 @@
+npm i -y
+
+touch index.js
+
+git init
+
+git config --global user.name "Bruno"
+
+git config --global user.email brunocventura98@outlook.com
