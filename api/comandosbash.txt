@@ -7,3 +7,23 @@ git init
 git config --global user.name "Bruno"
 
 git config --global user.email brunocventura98@outlook.com
+
+git commit -m "chore: Estrutura do projeto"
+
+git remote add origin https://github.com/brunoventura98/ProjetoAPI.git
+git branch -M main
+git push -u origin main
+
+git checkout -b dev
+
+npm install express
+
+npm i cors
+
+npm i body-parser
+
+node index.js
+
+npm i nodemon
+
+npm run server -> Server sempre vai rodar
